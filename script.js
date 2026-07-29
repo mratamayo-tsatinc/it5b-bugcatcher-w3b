@@ -1,14 +1,10 @@
 const EXERCISES = [
-	'OperatorTest1.java',
-	'OperatorTest2.java',
-	'OperatorTest3.java',
-	'OperatorTest4.java',
-	'OperatorTest5.java',
-	'OperatorTest6.java',
-	'OperatorTest7.java',
-	'OperatorTest8.java',
-	'OperatorTest9.java',
-	'OperatorTest10.java'
+	'WelcomeMessage.java',
+	'EngagingCharacter.java',
+	'EvenNumberParade.java',
+	'NameInput.java',
+	'RainbowArch.java',
+	'StarryAscension.java'
 ];
 
 let studentDatabase = [];
